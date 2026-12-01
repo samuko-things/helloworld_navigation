@@ -30,7 +30,7 @@ controller_node:
       use_fixed_curvature_lookahead: false
       curvature_lookahead_dist: 1.0
       interpolate_curvature_after_goal: false
-      use_obstacle_regulated_linear_velocity_scaling: true
+      use_obstacle_regulated_linear_velocity_scaling: false
       obstacle_scaling_dist: 0.4
       obstacle_scaling_gain: 0.8
       min_approach_linear_velocity: 0.05
@@ -78,6 +78,7 @@ planner_node:
       # plugin: easynav_simple_planner/SimplePlanner
       plugin: easynav_lazy_theta_simple_planner/LazyThetaSimplePlanner
       robot_radius: 0.15
+      clearance_distance: 0.1
 
 sensors_node:
   ros__parameters:
